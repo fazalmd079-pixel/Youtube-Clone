@@ -1,0 +1,60 @@
+.side-bar{
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    top: 48px;
+    background-color: white;
+    width: 64px;
+    
+    z-index: 200;
+    padding-top: 5px;
+    
+}
+.sidebar-link{
+    
+    height: 58px;
+    margin-bottom: 1px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    cursor: pointer;
+    
+    
+
+}
+.sidebar-link:hover{
+    background-color:rgb(238, 238, 238);
+}
+
+.side-home{
+    height: 24px;
+    width: 20px;
+    
+   
+    
+   
+    
+    
+}
+.sidebar-link img{
+    height: 18px;
+    margin-bottom: 4px;
+    width: auto;
+}
+
+
+
+.side-bar div{
+    font-family: Roboto,Arial;
+    font-size: 8px;
+    
+}
+.sidebar-link img{
+    height: 24px;
+    margin-bottom: 4px;
+}
+.video-grid a {
+    text-decoration: none;
+    color: inherit;
+}
